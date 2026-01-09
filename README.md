@@ -29,14 +29,17 @@ projeto_saude_materna/
 - **Scikit-learn**: Biblioteca essencial para Machine Learning, utilizada na implementação dos modelos e métricas de avaliação.
 - **Jupyter Notebook**: Ambiente interativo para desenvolvimento, documentação e apresentação do código e resultados.
 
-## 📊 Análise Exploratória de Dados (EDA)
+## 📊 Notebooks do Projeto
 
-O notebook `Maternal_Health_EDA.ipynb` oferece uma análise aprofundada do dataset, revelando padrões e relações importantes. As principais descobertas incluem:
+Este projeto é composto por dois notebooks Jupyter principais, cada um com um foco específico:
 
-- **Distribuição dos Níveis de Risco**: O dataset apresenta uma distribuição razoável entre as categorias de risco (Baixo, Médio, Alto), permitindo um treinamento balanceado dos modelos.
-- **Glicemia (BS)**: Níveis de glicemia consistentemente mais altos e com maior dispersão são observados em pacientes de alto risco, indicando uma forte correlação com o desfecho.
-- **Pressão Arterial (SystolicBP e DiastolicBP)**: Ambas as pressões arteriais mostram uma tendência de aumento em pacientes com níveis de risco mais elevados.
-- **Matriz de Correlação**: Confirma que `BS` e `SystolicBP` são os indicadores com maior correlação com a variável alvo `RiskLevel`.
+1.  **`Maternal_Health_EDA.ipynb` - Análise Exploratória de Dados (EDA)**:
+    *   **Objetivo**: Realizar uma investigação aprofundada do dataset para entender a distribuição das variáveis, identificar padrões, detectar anomalias e visualizar as relações entre os indicadores de saúde e o nível de risco materno. Este notebook é fundamental para a fase de compreensão dos dados e para embasar as decisões de pré-processamento e modelagem.
+    *   **Conteúdo**: Inclui estatísticas descritivas, gráficos de distribuição (histogramas, boxplots, violin plots), análises de correlação (matriz de calor) e visualizações específicas que comparam os sinais vitais (Glicemia, Pressão Arterial, Frequência Cardíaca, etc.) com os diferentes níveis de risco.
+
+2.  **`Maternal_Health_Risk_Project.ipynb` - Modelagem de Machine Learning**:
+    *   **Objetivo**: Implementar o pipeline completo de Machine Learning para a predição do risco de saúde materna. Isso envolve desde o pré-processamento final dos dados até o treinamento, avaliação e comparação de múltiplos modelos de classificação.
+    *   **Conteúdo**: Abrange etapas como tratamento de valores ausentes, codificação de variáveis categóricas, normalização/escalonamento de features, divisão dos dados em conjuntos de treino e teste, implementação de três modelos de classificação (Regressão Logística, Random Forest e Support Vector Machine), avaliação de desempenho com métricas como `classification_report`, `accuracy_score` e `f1_score`, e análise da importância das features.
 
 ## 🧠 Modelagem Preditiva
 
@@ -78,9 +81,14 @@ Para replicar e explorar este projeto, siga os passos abaixo:
     ```
     Seu navegador abrirá uma interface onde você poderá navegar até os notebooks `Maternal_Health_Risk_Project.ipynb` e `Maternal_Health_EDA.ipynb` e executá-los célula por célula.
 
+## 🤝 Contribuições
 
+Contribuições são bem-vindas! Sinta-se à vontade para abrir issues para sugestões ou melhorias, ou enviar pull requests com novas funcionalidades ou correções.
 
 ## 📄 Licença
 
 Este projeto está licenciado sob a licença MIT. Veja o arquivo `LICENSE` para mais detalhes.
 
+## 🙏 Agradecimentos
+
+À equipe da Pós-Graduação pelo desafio e à comunidade de Machine Learning pelo contínuo desenvolvimento de ferramentas e recursos que tornam projetos como este possíveis.
